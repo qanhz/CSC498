@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BookFriend - Chat</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="container">
+    <a class="logo" href = "index.html"> 
+        <span><img src="assets/img/icon.jpg" width="50" height="50" /></span>
+        <span>BookFriend</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="browse.html">Browse</a>
+      <a href="chat.html">Chat</a>
+      <button class="signin-btn">Sign In</button>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+    <h1>Chat with BookFriend</h1>
+
+    <div id="chat-box" class="chat-box"></div>
+
+    <input type="text" id="chat-input" placeholder="Ask for a recommendation...">
+    <button onclick="sendMessage()">Send</button>
+</div>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
